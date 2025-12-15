@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kartuvės - Lietuviškas Žaidimas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Kartuvės</h1>
+
+        <div class="hangman">
+            <svg viewBox="0 0 200 250" class="hangman-svg">
+                <!-- Gallows -->
+                <line x1="20" y1="230" x2="100" y2="230" class="gallows"/>
+                <line x1="60" y1="230" x2="60" y2="20" class="gallows"/>
+                <line x1="60" y1="20" x2="140" y2="20" class="gallows"/>
+                <line x1="140" y1="20" x2="140" y2="50" class="gallows"/>
+
+                <!-- Head -->
+                <circle cx="140" cy="70" r="20" class="body-part" id="head"/>
+                <!-- Body -->
+                <line x1="140" y1="90" x2="140" y2="150" class="body-part" id="body"/>
+                <!-- Left Arm -->
+                <line x1="140" y1="110" x2="110" y2="140" class="body-part" id="left-arm"/>
+                <!-- Right Arm -->
+                <line x1="140" y1="110" x2="170" y2="140" class="body-part" id="right-arm"/>
+                <!-- Left Leg -->
+                <line x1="140" y1="150" x2="110" y2="190" class="body-part" id="left-leg"/>
+                <!-- Right Leg -->
+                <line x1="140" y1="150" x2="170" y2="190" class="body-part" id="right-leg"/>
+            </svg>
+        </div>
+
+        <div class="word-display" id="word-display"></div>
+
+        <div class="message" id="message"></div>
+
+        <div class="keyboard" id="keyboard"></div>
+
+        <button class="new-game-btn" id="new-game-btn" style="display: none;">Naujas Žaidimas</button>
+
+        <div class="stats">
+            <span>Klaidos: <span id="wrong-count">0</span>/6</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
